@@ -38,6 +38,12 @@ Your grade for the course depends on completing the following assignments.
 | Progress Report 7         |  8     |   Apr 29   |
 | Progress Report 8         |  8     |   May 13   |
 
+In addition to the 3 required events, you can either engage in additional discussions on Discord about the theory of game design or work on building a video game (or do both). You can change your focus along the way so you don't need to know exactly what you want to do at the beginning of the course. 
+
+If your focus is on theory and discussion, then your progress reports should include your Discord nickname and a brief description of the topics you discussed since the last report. If you are taking notes, writing a blog, making videos or creating other means of researching and communicating game design principles, then provide these artifacts as links or email attachments with your reports.
+
+If your focus is on implementing a video game, then your progress report should describe the progress you made in that regard. Video game projects can be done individually or as part of a group.
+
 ## Course Grade Calculation
 
 There is a total of 100 possible points.
@@ -58,38 +64,6 @@ and then use the following scale to assign a letter grade.
 | 63 - 66  |   D   |
 | 60 - 62  |   D-  |
 |  0 - 59  |   F   |
-
-## Readability Criteria for Source Code
-
-Program readability is important because code is read over and over again in the process of fixing bugs and adding new functionality.  The following is a description of the criteria I use for my own development projects.
-
-| Criterion | Description |
-|-----------|-------------|
-| Patterns | Does the code adhere to patterns? To what degree can you predict how functionality was implemented by remembering a pattern rather than reading code? |
-| Organization | Is it easy to locate the file that contains specific implementation details?  Within a source code file is it easy to find the code implements specific functionality? |
-| Expressive and clear naming | Do variables, functions and classes have names that clearly express their purpose in the program? |
-| Clear responsibilities | Are responsibilities of functions, classes and other constructs clear and consistent with their names? Is the code structured to avoid reliance on side effects produced by functions? |
-| Narrow scope | Are identifiers  (such as variables and function names) given as narrow a scope as possible? |
-| Non-redundant | When 2 or more places inside a program need to perform the same activity, is that activity defined as a function and called as such from where it is needed? |
-| Cleanliness | Have unnecessary variables and logic been removed from the code? |
-| Assertions | Are assertions used to express and verify important preconditions and application state? |
-| Errors | Is the code written to help determine the source of errors that may be otherwise difficult to determine? |
-| Logical indentation | Does indentation show logical structure? |
-| Consistent indentation | Does indentation follow a consistent policy? |
-| Portable indentation | If tabs are used for indentation, are they used everywhere instead of spaces?<br><br> _Keep in mind that tabs display differently in different viewing and editing tools. This is a problem if you mix spaces with tabs to achieve indentation. If you use tabs, then make sure that you do not use spaces anywhere in your code to achieve indentation._ |
-| Logical spacing | Does spacing show logical structure? |
-| Consistent spacing | Does spacing follow a consistent policy? |
-| Necessary comments | Are comments included when needed? |
-| Unnecessary comments | Are superfluous comments omitted? Prefer assertions over comments to document your design. |
-| Spelling | Are user-defined identifiers free of spelling errors? Are comments and other documentation free of spelling and grammatical errors? |
-| Maximum specificity | Are there conditional expressions that can be made more specific?<br><br>example: x === -1 is more specific than x < 0<br><br>This criterion is similar to _narrow scope_ but I put it last because I prefer to violate this rule sometimes. |
-| No warnings | Does your IDE and other build tools report warnings? Never ignore a warning and resist disabling warnings.  Disable only specific warnings that you are 100% sure can not be fixed reasonably in another way.  Warnings will save you a lot of time. |
-| Minimal workarounds | Does your code include workarounds for errors that you couldn't fully understand? If you believe something you wrote should work but doesn't, discover the source of the error rather than coding around it. However, some errors result from bugs in the operating system, browser or other runtime system you depend on, which requires a workaround. |
-
-## Academic Integrity
-
-Using free open source code written by others is standard practice in software engineering.
-So you can include code written from others in your work, but make sure that you label it as such.
 
 ## Students with disabilities
 
