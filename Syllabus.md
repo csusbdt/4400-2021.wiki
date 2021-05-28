@@ -17,8 +17,6 @@ I will regularly make myself available on Discord to answer questions.
 
 ## Course Format
 
-UNDER CONSTRUCTION
-
 Course requirements are flexible in order to allow students to explore game design in a way that is most beneficial to them.
 Students can emphasize theory or practice, depending on their learning goals.
 
