@@ -44,6 +44,11 @@ If your focus is on theory and discussion, then your progress reports should inc
 
 If your focus is on implementing a video game, then your progress report should describe the progress you made in that regard. Video game projects can be done individually or as part of a group.
 
+If your focus includes both theory and practice, then report on both of these areas.
+
+The first progress report should include an description of your focus, goals and expected activities.
+Changes to these should be described in subsequent reports.
+
 ## Course Grade Calculation
 
 There is a total of 100 possible points.
