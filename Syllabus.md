@@ -26,27 +26,25 @@ Your grade for the course depends on completing the following assignments.
 
 | Assignment                | Points | Deadline             |
 |---------------------------|:------:|----------------------|
-| Event 1                   | 12     | last progress report |
-| Event 2                   | 12     | last progress report |
-| Event 3                   | 12     | last progress report |
-| Progress Report 1         |  8     |   Feb 4    |
-| Progress Report 2         |  8     |   Feb 18   |
-| Progress Report 3         |  8     |   Mar 4    |
-| Progress Report 4         |  8     |   Mar 18   |
-| Progress Report 5         |  8     |   Apr 1    |
-| Progress Report 6         |  8     |   Apr 15   |
-| Progress Report 7         |  8     |   Apr 29   |
-| Progress Report 8         |  8     |   May 13   |
+| Game analysis session 1   | 12     | last progress report |
+| Game analysis session 2   | 12     | last progress report |
+| Game analysis session 3   | 12     | last progress report |
+| Progress report 1         |  8     |   Feb 4    |
+| Progress report 2         |  8     |   Feb 18   |
+| Progress report 3         |  8     |   Mar 4    |
+| Progress report 4         |  8     |   Mar 18   |
+| Progress report 5         |  8     |   Apr 1    |
+| Progress report 6         |  8     |   Apr 15   |
+| Progress report 7         |  8     |   Apr 29   |
+| Progress report 8         |  8     |   May 13   |
 
-In addition to the 3 required events, you can either engage in additional discussions on Discord about the theory of game design or work on building a video game (or do both). You can change your focus along the way so you don't need to know exactly what you want to do at the beginning of the course. 
+The course will include a several game analysis sessions.  You are required to attend at least three sessions.  Your attendance in them should be mentioned in your progress reports.
 
-If your focus is on theory and discussion, then your progress reports should include your Discord nickname and a brief description of the topics you discussed since the last report. If you are taking notes, writing a blog, making videos or creating other means of researching and communicating game design principles, then provide these artifacts as links or email attachments with your reports.
+In addition to the game analysis sessions, you can either engage in additional discussions on Discord about game design or work on building a video game (or do both). You can change your focus along the way so you don't need to know exactly what you want to do at the beginning of the course. 
 
-If your focus is on implementing a video game, then your progress report should describe the progress you made in that regard. Video game projects can be done individually or as part of a group.
+Your progress reports should include your Discord nickname and a brief description of your activities since the last report. If you are taking notes, writing a blog, making videos or creating other means of researching and communicating game design principles, then provide these artifacts as links or email attachments with your reports. If your focus includes implementing a video game, then your progress report should describe the progress you made in that regard. Video game projects can be done individually or as part of a group.
 
-If your focus includes both theory and practice, then report on both of these areas.
-
-The first progress report should include an description of your focus, goals and expected activities.
+The first progress report should include a description of your focus, goals and expected activities.
 Changes to these should be described in subsequent reports.
 
 ## Course Grade Calculation
