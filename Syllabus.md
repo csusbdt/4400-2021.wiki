@@ -11,14 +11,23 @@ Office hours        : Direct message me over Discord or send me an email if you 
 * Learn video game design principles.
 * Improve ability to create video games.
 
-## Discord
-
-I will regularly make myself available on Discord to answer questions.
-
 ## Course Format
 
-Course requirements are flexible in order to allow students to explore game design in a way that is most beneficial to them.
+Course requirements are flexible in order to allow students to explore game design
+in a way that is most beneficial to them.
 Students can emphasize theory or practice, depending on their learning goals.
+
+The instructional methodology for this class is project-based learning.
+Based on personal interest and prior knowledge levels of game design,
+students define their own learning goals and project activities 
+with the exception of 3 required game analysis sessions.
+
+All work for this course can be done remotely through Discord and email.
+The assigned room on campus for this course is for optional group work and collaboration with other students.
+All required activities for this course are defined right here in this syllabus.
+However, I am using Discord for public class-level interactions and also private messaging.
+I will regularly make myself available on Discord to answer questions
+and provide assistance or guidance.
 
 Your grade for the course depends on completing the following assignments.
 
@@ -36,9 +45,12 @@ Your grade for the course depends on completing the following assignments.
 | Progress report 7         |  8     |   Apr 29   |
 | Progress report 8         |  8     |   May 13   |
 
-The course will include a several game analysis sessions.  You are required to attend at least three sessions.  Your attendance in them should be mentioned in your progress reports.
+The course will include several game analysis sessions; you are required to attend at least three sessions.
+Your attendance in them should be mentioned in your progress reports.
 
-In addition to the game analysis sessions, you can either engage in additional discussions on Discord about game design or work on building a video game (or do both). You can change your focus along the way so you don't need to know exactly what you want to do at the beginning of the course. 
+In addition to the game analysis sessions, you can either engage in additional discussions 
+on Discord (or on campus) about game design or work on building a video game (or do both).
+You can change your focus along the way, so you don't need to know exactly what you want to do at the beginning of the course. 
 
 Your progress reports should include your Discord nickname and a brief description of your activities since the last report. If you are taking notes, writing a blog, making videos or creating other means of researching and communicating game design principles, then provide these artifacts as links or email attachments with your reports. If your focus includes implementing a video game, then your progress report should describe the progress you made in that regard. Video game projects can be done individually or as part of a group.
 
