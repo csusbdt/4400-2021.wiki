@@ -36,14 +36,14 @@ Your grade for the course depends on completing the following assignments.
 | Game analysis session 1   | 12     | last progress report |
 | Game analysis session 2   | 12     | last progress report |
 | Game analysis session 3   | 12     | last progress report |
-| Progress report 1         |  8     |   Feb 4    |
-| Progress report 2         |  8     |   Feb 18   |
-| Progress report 3         |  8     |   Mar 4    |
-| Progress report 4         |  8     |   Mar 18   |
-| Progress report 5         |  8     |   Apr 1    |
-| Progress report 6         |  8     |   Apr 15   |
-| Progress report 7         |  8     |   Apr 29   |
-| Progress report 8         |  8     |   May 13   |
+| Progress Report 1         |  8     |   Sep 1    |
+| Progress Report 2         |  8     |   Sep 15   |
+| Progress Report 3         |  8     |   Sep 29  |
+| Progress Report 4         |  8     |   Oct 13  |
+| Progress Report 5         |  8     |   Oct 27   |
+| Progress Report 6         |  8     |   Nov 10   |
+| Progress Report 7         |  8     |   Nov 24   |
+| Progress Report 8         |  8     |   Dec 8   |
 
 The course will include several game analysis sessions; you are required to attend at least three sessions.
 Your attendance in them should be mentioned in your progress reports.
